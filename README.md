@@ -8,6 +8,4 @@ TimeMastered
 
 This Mod recreates the Time Master mod
 
-For your mod, remember to add the GitHub topic "btd6-mod"
-
 [![Requires BTD6 Mod Helper](https://raw.githubusercontent.com/gurrenm3/BTD-Mod-Helper/master/banner.png)](https://github.com/gurrenm3/BTD-Mod-Helper#readme)
